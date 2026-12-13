@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Noyon - Personal Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Noyon.</a>
+  <button id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<section id="home" class="hero">
+  <div>
+    <p>Hello, I'm</p>
+    <h1>Md. Noyon</h1>
+    <h2>Graphic Designer &amp; Digital Marketer</h2>
+    <p>I am a freelancer from Mymensingh, Bangladesh. I create clean graphic designs, logos, icons and social media content.</p>
+    <a class="btn" href="#projects">View My Projects</a>
+    <a class="btn outline" href="#contact">Contact Me</a>
+  </div>
+  <img class="profile" src="images/profile.jpg" alt="Profile picture of NOYON">
+</section>
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am currently studying Honours and working as a freelancer. I have completed Graphic Design Level 3. My career goal is to become a professional graphic designer and digital marketer, and my interests are design, technology and creative work.</p>
+</section>
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skill"><span>Graphic Design</span><div class="bar"><i data-w="90"></i></div><b>90%</b></div>
+  <div class="skill"><span>Adobe Photoshop</span><div class="bar"><i data-w="85"></i></div><b>85%</b></div>
+  <div class="skill"><span>Adobe Illustrator</span><div class="bar"><i data-w="80"></i></div><b>80%</b></div>
+  <div class="skill"><span>Digital Marketing</span><div class="bar"><i data-w="75"></i></div><b>75%</b></div>
+  <div class="skill"><span>MS Word, Excel &amp; PowerPoint</span><div class="bar"><i data-w="85"></i></div><b>85%</b></div>
+  <div class="skill"><span>HTML, CSS &amp; JavaScript</span><div class="bar"><i data-w="70"></i></div><b>70%</b></div>
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article><img src="images/project1.jpg" alt="Logo and brand identity design"><h3>Logo &amp; Brand Identity</h3><p>Modern logo and complete brand identity design for businesses, including business cards and stationery.</p></article>
+    <article><img src="images/project2.jpg" alt="Social media design"><h3>Social Media Design</h3><p>Attractive Facebook and Instagram post, banner and cover designs for online promotion.</p></article>
+    <article><img src="images/project3.jpg" alt="Poster and banner design"><h3>Poster &amp; Banner Design</h3><p>Professional advertising posters and banners with bold colours and clean layout.</p></article>
+  </div>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li><b>Honours</b> - Currently studying at Shahid Smrity Govt. College, Muktagacha, Mymensingh</li>
+    <li><b>HSC</b> - GPA 4.17, Sirta High School and College (2022)</li>
+    <li><b>Graphic Design Level 3</b> - Completed</li>
+  </ul>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: mdn612501@gmail.com</p>
+  <p>Phone / WhatsApp: 01920922719</p>
+  <p>Social Media: <a href="https://www.facebook.com/profile.php?id=61571364366743" target="_blank">Facebook</a> | <a href="#">GitHub</a></p>
+  <form id="contactForm">
+    <input required placeholder="Your Name">
+    <input required type="email" placeholder="Your Email">
+    <textarea required placeholder="Your Message"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+    <p id="formMsg"></p>
+  </form>
+</section>
+<footer>© 2026 NOYON. All rights reserved.</footer>
+<script src="script.js"></script>
+</body>
+</html>
